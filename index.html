@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jasmine Oliphant</title>
+<meta name="description" content="Jasmine Oliphant helps technical sales teams turn complex products into conversations customers understand.">
+<meta property="og:title" content="Jasmine Oliphant">
+<meta property="og:description" content="I help technical sales teams turn complex products into conversations customers understand.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--papaya:#BD6809;--berry:#9A3F4A;--wine:#3D1419;--palm:#2F4731;--blush:#F7E7E2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--wine);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:300;line-height:1.08;margin:0;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}h3{font-size:clamp(25px,2.6vw,30px)}
+p{margin:0;text-wrap:pretty}a{color:inherit}
+.in{max-width:1180px;margin:auto;padding-inline:clamp(20px,5vw,56px)}
+.pill{display:inline-flex;align-items:center;min-height:50px;padding:0 28px;border-radius:99px;background:var(--berry);color:#fff;font-weight:600;text-decoration:none;border:1.5px solid var(--berry);transition:background .2s,color .2s}
+.pill:hover{background:var(--wine);border-color:var(--wine)}
+.pill.o{background:none;color:var(--berry)}.pill.o:hover{background:var(--berry);color:#fff}
+a:focus-visible{outline:3px solid var(--papaya);outline-offset:4px;border-radius:99px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(104deg,#fff 0 18%,transparent 18.2% 30%,#ffffffb0 30.2% 42%,transparent 42.2% 54%,#ffffff80 54.2% 66%,transparent 66.2%),linear-gradient(180deg,#fbf1ed,#F3DAD3)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:22px}
+nav b{font:400 24px/1 Fraunces,Georgia,serif}
+nav div{display:flex;gap:28px}nav div a{text-decoration:none;font-weight:600;font-size:15px;padding:12px 0}nav div a:hover{color:var(--berry)}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,84px);align-items:end;padding-top:20px}
+.photo{position:relative;overflow:hidden;height:clamp(400px,46vw,540px);border-radius:999px 999px 0 0;background:linear-gradient(180deg,#EDB98F,#D98A6A)}
+.photo img{position:absolute;bottom:0;left:50%;width:110%;max-width:none;height:auto;transform:translateX(-51.5%)}
+.say{align-self:center;padding-block:20px 60px}
+h1{font-size:clamp(34px,4.5vw,54px)}
+.say p{font-size:clamp(18px,1.7vw,20px);margin:24px 0 32px;max-width:31em}
+.go{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:680px){nav div{display:none}.top{grid-template-columns:minmax(0,1fr);gap:0;padding-top:4px}.photo{order:2;height:330px;width:min(290px,80%);margin:auto}.say{padding-block:14px 40px}}
+</style>
+<header class="hero">
+  <div class="in">
+    <nav><b>Jasmine Oliphant</b><div><a href="#help">How I can help</a><a href="#ideas">Ideas</a><a href="#about">About</a></div></nav>
+    <div class="top">
+      <div class="photo"><img src="jasmine.webp" width="960" height="959" alt="Jasmine Oliphant smiling in a black blazer"></div>
+      <div class="say">
+        <h1>I help technical sales teams turn complex products into conversations customers understand.</h1>
+        <p>I'm Jasmine, a solutions engineer in Raleigh with nearly 10 years at Cisco. I've worked both sides of it: tracking down network problems, and explaining the technology to the people buying it.</p>
+        <div class="go"><a class="pill" href="https://www.linkedin.com/in/jasmineoliphant">Connect on LinkedIn</a></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+.good{padding-block:clamp(64px,9vw,120px)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px);margin-top:clamp(36px,5vw,60px)}
+.who{margin-top:20px;font-size:clamp(18px,1.8vw,21px);max-width:36em}
+.good h3{color:var(--berry)}.good .three p{margin-top:14px}
+dl{margin:clamp(48px,6vw,76px) 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px);border-top:1px solid #e7cfc8;padding-top:34px}
+dt{font:300 clamp(48px,5.4vw,68px)/1 Fraunces,Georgia,serif;color:var(--papaya)}dd{margin:10px 0 0}
+@media(max-width:680px){dl{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="good in" id="help">
+  <h2>What I can help you do</h2>
+  <p class="who">The people I help most are technical sales leaders, and they usually come to me when their engineers know the product but can't get it to click with customers.</p>
+  <div class="three">
+    <div><h3>Get new sales engineers ready for customers</h3><p>Knowing the product isn't the same as running discovery, giving a demo, or handling a tough question. I build training around real customer scenarios, so they practice before it counts.</p></div>
+    <div><h3>Get people using the technology you paid for</h3><p>I run the demos, lunch and learns, and training sessions that show each team what the tool does for their job, so it doesn't sit there unused.</p></div>
+    <div><h3>Find out why the network issue keeps coming back</h3><p>I pull data from across the network into dashboards that show the pattern, so the team can fix the cause and not only the next ticket.</p></div>
+  </div>
+  <dl>
+    <div><dt>28%</dt><dd>fewer problem investigations on a program I worked on for a major US bank</dd></div>
+    <div><dt>22%</dt><dd>better resolution efficiency on that same program</dd></div>
+    <div><dt>100+</dt><dd>people downloaded my sales engineer training framework in its first week</dd></div>
+  </dl>
+</section>
+
+<style>
+.ideas{background:var(--blush);border-radius:clamp(28px,5vw,64px);padding-block:clamp(56px,8vw,104px)}
+.ideas .lead{margin-top:16px;font-size:19px;max-width:34em}
+.ideas .three{gap:clamp(18px,2vw,26px)}
+.card{border-radius:26px;overflow:hidden;background:#fff}
+.card svg{display:block;width:100%;height:auto}
+.card div{padding:24px 26px 32px}.card p{margin-top:10px}
+</style>
+<section class="ideas" id="ideas">
+  <div class="in">
+    <h2>Ideas I'm working on</h2>
+    <p class="lead">Each one started with something that bugged me enough to want to fix it.</p>
+    <div class="three">
+      <article class="card">
+        <svg viewBox="0 0 360 250" aria-hidden="true"><path fill="#2F4731" d="M0 0h360v250H0z"/><circle cx="276" cy="66" r="25" fill="#F7E7E2"/><circle cx="287" cy="59" r="22" fill="#2F4731"/><path d="M0 214h360v36H0z" fill="#22341F"/><path d="M98 214v-88l82-62 82 62v88z" fill="#F7E7E2"/><path d="M180 64l82 62v88h-50V88z" fill="#E6CBC3"/><path d="M82 138l98-74 98 74" fill="none" stroke="#BD6809" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M160 214v-40a20 20 0 0 1 40 0v40z" fill="#9A3F4A"/><path d="M120 146h26v28h-26zM214 146h26v28h-26z" fill="#E9A24F"/></svg>
+        <div><h3>Quiet Smart</h3><p>A calmer home, with fewer chores to keep track of in your head.</p></div>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 360 250" aria-hidden="true"><path fill="#BD6809" d="M0 0h360v250H0z"/><path d="M0 218h360v32H0z" fill="#9c5406"/><path d="M152 84V34h56v50" fill="none" stroke="#3D1419" stroke-width="8" stroke-linejoin="round"/><circle cx="140" cy="216" r="10" fill="#3D1419"/><circle cx="220" cy="216" r="10" fill="#3D1419"/><rect x="112" y="70" width="136" height="142" rx="18" fill="#F7E7E2"/><path d="M212 70h18a18 18 0 0 1 18 18v106a18 18 0 0 1-18 18h-18z" fill="#E6CBC3"/><path d="M140 92v98M166 92v98M194 92v98M220 92v98" stroke="#9A3F4A" stroke-width="4" stroke-linecap="round"/><path d="M248 116l26 14-6 44-20-6z" fill="#9A3F4A"/></svg>
+        <div><h3>Stay Ready</h3><p>For women who want to look put together on the go without the last-minute scramble.</p></div>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 360 250" aria-hidden="true"><path fill="#9A3F4A" d="M0 0h360v250H0z"/><g fill="none" stroke="#E9A24F" stroke-width="11"><circle cx="104" cy="120" r="42"/><circle cx="190" cy="140" r="42"/></g><g fill="none" stroke="#F7D9A8" stroke-width="3" stroke-linecap="round"><path d="M72 104a36 36 0 0 1 22-19M158 124a36 36 0 0 1 22-19"/></g><path d="M104 78V60M190 98V80" stroke="#E9A24F" stroke-width="4" stroke-linecap="round"/><circle cx="104" cy="56" r="6" fill="#F7E7E2"/><circle cx="190" cy="76" r="6" fill="#F7E7E2"/><circle cx="282" cy="166" r="33" fill="none" stroke="#F7E7E2" stroke-width="9"/><path d="M262 108l10-14h20l10 14-20 26z" fill="#fff"/><path d="M282 134l20-26h-14z" fill="#E6CBC3"/></svg>
+        <div><h3>Everyday Jewelry Box</h3><p>A better home for the pieces you reach for every day.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{padding-block:clamp(64px,9vw,120px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(8px,7vw,96px)}
+.about p{margin-top:12px;margin-bottom:16px;font-size:19px;max-width:34em}
+@media(max-width:680px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about in" id="about">
+  <div>
+    <h2>A little about me</h2>
+  </div>
+  <div>
+    <p>I've worked in IT since high school. At Cisco I went from problem management to solutions engineering, and in every role I ended up doing the same thing: noticing the gap and building something to close it.</p>
+    <p>Now I bring that to the teams I work with and the products I wish already existed.</p>
+  </div>
+</section>
+
+<style>
+footer{background:var(--wine);color:#fff;padding-block:clamp(56px,8vw,100px);text-align:center}
+footer p{margin:18px auto 30px;font-size:19px;max-width:28em}
+footer .pill{background:#fff;color:var(--wine);border-color:#fff}
+</style>
+<footer>
+  <div class="in">
+    <h2>Getting a technical team ready for customers?</h2>
+    <p>Tell me where they're getting stuck.</p>
+    <a class="pill" href="https://www.linkedin.com/in/jasmineoliphant">Connect on LinkedIn</a>
+  </div>
+</footer>
+</body>
+</html>
