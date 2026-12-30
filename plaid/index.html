@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>A note to Plaid | Jasmine Oliphant</title>
+<meta name="description" content="A personal introduction from Jasmine Oliphant to the team at Plaid.">
+<meta property="og:title" content="A note to Plaid, from Jasmine Oliphant">
+<meta property="og:description" content="How I think, how I work with customers, and why Plaid.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--papaya:#BD6809;--berry:#9A3F4A;--wine:#3D1419;--palm:#2F4731;--blush:#F7E7E2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--wine);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:300;line-height:1.08;margin:0;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}h3{font-size:clamp(25px,2.6vw,30px)}
+p{margin:0;text-wrap:pretty}a{color:inherit}
+.in{max-width:1180px;margin:auto;padding-inline:clamp(20px,5vw,56px)}
+.pill{display:inline-flex;align-items:center;min-height:50px;padding:0 28px;border-radius:99px;background:var(--berry);color:#fff;font-weight:600;text-decoration:none;border:1.5px solid var(--berry);transition:background .2s,color .2s}
+.pill:hover{background:var(--wine);border-color:var(--wine)}
+.pill.o{background:none;color:var(--berry)}.pill.o:hover{background:var(--berry);color:#fff}
+a:focus-visible{outline:3px solid var(--papaya);outline-offset:4px;border-radius:99px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero{background:linear-gradient(104deg,#fff 0 18%,transparent 18.2% 30%,#ffffffb0 30.2% 42%,transparent 42.2% 54%,#ffffff80 54.2% 66%,transparent 66.2%),linear-gradient(180deg,#fbf1ed,#F3DAD3)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:22px}
+nav b{font:400 24px/1 Fraunces,Georgia,serif}
+nav div{display:flex;gap:28px}nav div a{text-decoration:none;font-weight:600;font-size:15px;padding:12px 0}nav div a:hover{color:var(--berry)}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,84px);align-items:end;padding-top:20px}
+.photo{position:relative;overflow:hidden;height:clamp(400px,46vw,540px);border-radius:999px 999px 0 0;background:linear-gradient(180deg,#EDB98F,#D98A6A)}
+.photo img{position:absolute;bottom:0;left:50%;width:110%;max-width:none;height:auto;transform:translateX(-51.5%)}
+.say{align-self:center;padding-block:20px 60px}
+h1{font-size:clamp(34px,4.5vw,54px)}
+.say p{font-size:clamp(18px,1.7vw,20px);margin:24px 0 32px;max-width:31em}
+.go{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:680px){nav div{display:none}.top{grid-template-columns:minmax(0,1fr);gap:0;padding-top:4px}.photo{order:2;height:330px;width:min(290px,80%);margin:auto}.say{padding-block:14px 40px}}
+
+.good{padding-block:clamp(64px,9vw,120px)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px);margin-top:clamp(36px,5vw,60px)}
+.who{margin-top:20px;font-size:clamp(18px,1.8vw,21px);max-width:36em}
+.good h3{color:var(--berry)}.good .three p{margin-top:14px}
+dl{margin:clamp(48px,6vw,76px) 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px);border-top:1px solid #e7cfc8;padding-top:34px}
+dt{font:300 clamp(48px,5.4vw,68px)/1 Fraunces,Georgia,serif;color:var(--papaya)}dd{margin:10px 0 0}
+@media(max-width:680px){dl{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:var(--wine);color:#fff;padding-block:clamp(56px,8vw,100px);text-align:center}
+footer p{margin:18px auto 30px;font-size:19px;max-width:28em}
+footer .pill{background:#fff;color:var(--wine);border-color:#fff}
+
+nav b a{text-decoration:none}
+.note{padding-block:clamp(56px,8vw,104px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(8px,7vw,96px)}
+.note p{font-size:19px;max-width:34em;margin:12px 0 16px}
+.blush{background:var(--blush);border-radius:clamp(28px,5vw,64px)}
+.good dl{margin-top:clamp(36px,5vw,60px)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2vw,26px);margin-top:clamp(32px,4vw,52px)}
+.two article{background:#fff;border:1px solid #e7cfc8;border-radius:26px;padding:30px 32px 34px}
+.two h3{color:var(--berry)}.two p{margin-top:14px}
+footer .go{justify-content:center}footer .pill.o{background:none;color:#fff}footer .pill:hover,footer .pill.o:hover{background:var(--blush);color:var(--wine);border-color:var(--blush)}
+@media(max-width:680px){.note,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="in">
+    <nav><b><a href="/">Jasmine Oliphant</a></b><div><a href="#why">Why Plaid</a><a href="#how">How I work</a><a href="#work">My work</a><a href="#bring">What I'd bring</a></div></nav>
+    <div class="top">
+      <div class="photo"><img src="../jasmine.webp" width="960" height="959" alt="Jasmine Oliphant smiling in a black blazer"></div>
+      <div class="say">
+        <h1>Hi, Plaid. I'm the person behind the resume.</h1>
+        <p>I'm interested in your Sales Engineer roles in Banking and Wealth and in Regulated Industries. My resume covers what I've done. This is how I think, how I work with customers, and why I'd like to do that work with you.</p>
+        <div class="go"><a class="pill" href="https://www.linkedin.com/in/jasmineoliphant">Connect on LinkedIn</a></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="note in" id="why">
+  <div><h2>Why Plaid</h2></div>
+  <div>
+    <p>AI is moving fast, and new apps are showing up faster than I can decide which ones to trust. As a consumer, I don't want to type my bank password into yet another one and hope it's secure. I want to know my information is protected and that I'm the one in control of it. It's reassuring to see Plaid working on exactly that.</p>
+    <p>Having worked with major financial institutions, I also understand what it takes to introduce new technology without compromising security, reliability or customer trust. That's what interests me about Plaid, and why I believe in where you're headed.</p>
+  </div>
+</section>
+
+<section class="blush" id="how">
+  <div class="good in">
+    <h2>How I work with customers</h2>
+    <div class="three">
+      <div><h3>I look for the friction</h3><p>Before I show anything, I want to know where things get stuck and what it's costing you. Then I decide what's worth showing.</p></div>
+      <div><h3>I slow down when it matters</h3><p>When a customer was frustrated with something they already owned, another demo wasn't the answer. I brought in the right people, listened, and adjusted to what they were ready for.</p></div>
+      <div><h3>I close the gap I notice</h3><p>If something keeps getting in the team's way, I look for the pattern behind it and build something that makes it work better.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="good in" id="work">
+  <h2>What that looks like in my work</h2>
+  <div class="three">
+    <div><h3>From reactive to proactive</h3><p>For a major US bank, I built a proactive root cause analysis process and owned the program behind it. Using Splunk, we found patterns earlier and changed how we approached recurring problems.</p></div>
+    <div><h3>Helping sales engineers become trusted advisors</h3><p>I saw and experienced how hard it was to turn product knowledge into customer readiness, so I built <b>Architect-Ready SEs</b>, a competency-based enablement framework.</p></div>
+    <div><h3>AI does the digging. I make the call.</h3><p>I built an AI research workflow that equips me with the full picture: who's deciding, what they care about, and where our goals line up, so the demo fits the room and moves the sale forward.</p></div>
+  </div>
+  <dl>
+    <div><dt>28%</dt><dd>reduction in recurring network problem investigations, with 22% more completed</dd></div>
+    <div><dt>52%</dt><dd>reduction in weekly alert tickets, from a team effort I facilitated</dd></div>
+    <div><dt>100+</dt><dd>unique framework downloads within a week of sharing it with just four people: a director, a manager and two thought leaders</dd></div>
+  </dl>
+</section>
+
+<section class="blush" id="bring">
+  <div class="good in">
+    <h2>What I could bring to your team</h2>
+    <div class="two">
+      <article><h3>Banking and Wealth</h3><p>I've worked with large banks on both sides of the sale, from improving how one handled recurring network problems to helping my account team win an agreement with another. I understand the importance of getting technical, security and business stakeholders aligned before a bank commits.</p></article>
+      <article><h3>Regulated Industries</h3><p>My Cisco accounts included healthcare, life sciences and utilities. I've worked with account teams to understand compliance requirements, operational risks and integration needs, and position technology around them.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="note in" id="outside">
+  <div><h2>Outside of work</h2></div>
+  <div>
+    <p>I'm originally from Charleston, South Carolina, and I live in Raleigh now. You'll find me on the golf course, redecorating a room that was probably fine, or putting together furniture for fun.</p>
+    <p>I'm also a dog mom to a very sassy schnauzer-poodle mix, and I'll put my brown butter chocolate chip cookies up against anyone's.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="in">
+    <h2>I'd love to meet the people behind Plaid, too.</h2>
+    <p>Tell me what your customers are trying to figure out.</p>
+    <div class="go"><a class="pill" href="https://www.linkedin.com/in/jasmineoliphant">Connect on LinkedIn</a><a class="pill o" href="/">See my site</a></div>
+  </div>
+</footer>
+</body>
+</html>
